@@ -76,6 +76,12 @@ No build tools or `npm install` needed:
 
 ---
 
+## Author
+
+Developed by **[AL LABIB](https://github.com/nextlabib)**.
+
+---
+
 ## License
 
 Licensed under the [MIT License](LICENSE).
