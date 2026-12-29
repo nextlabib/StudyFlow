@@ -1,5 +1,10 @@
 # StudyFlow
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-0f766e?style=flat-square&logo=github)](https://nextlabib.github.io/StudyFlow/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-4338ca?style=flat-square)](LICENSE)
+
+> **Live App:** [https://nextlabib.github.io/StudyFlow/](https://nextlabib.github.io/StudyFlow/)
+
 A clean, zero-dependency **Student Study Planner, Pomodoro Focus Timer, Flashcard Deck & Progress Analytics** workspace built with pure **HTML5, CSS3, and Vanilla JavaScript**.
 
 Works straight from the browser (`index.html`), persists everything privately in `localStorage`, and deploys effortlessly to **GitHub Pages**.
